@@ -54,7 +54,7 @@ python -m experiments.reproduce --verify --replay --download-california
 
 The download flag permits scikit-learn to fetch California housing. Other public datasets use the installed library loaders. These commands use one numerical thread. Add `--include-response` to also check the detailed numerical tables cited in the reviewer response. All generated files remain separate from supplied results.
 
-For the Gas CO and Superconductivity case studies (Table 7 and the additional Table F.3 rows), see the [regression reproduction instructions](experiments/regression/README.md).
+For Gas CO and Superconductivity, the [regression case studies](experiments/regression/README.md) reproduce the six original method rows in Table 7 and the SpanCancel recovery checks in Table F.3. The [label-aware and structured comparisons](experiments/comparisons/README.md) reproduce the full-data and augmented-leverage rows in Table 7, the ten-dataset label-aware comparison, the refit costs, and the 72 structured stress cases.
 
 ## Run new experiments
 
